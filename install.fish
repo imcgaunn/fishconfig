@@ -1,7 +1,7 @@
 #!/usr/bin/env fish
 # Symlink this repo into ~/.config/fish and install plugins + broot integration.
 
-set -l repo (status dirname)
+set -l repo (path resolve (status dirname))
 set -l target $HOME/.config/fish
 
 mkdir -p $target/functions
